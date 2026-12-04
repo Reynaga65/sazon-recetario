@@ -98,7 +98,10 @@ Luego abre `http://localhost:5500` (o el puerto que indique).
 
 ## Capturas de pantalla
 <img width="1919" height="809" alt="image" src="https://github.com/user-attachments/assets/a1c2f7c5-dceb-46cc-8517-32db42ff432c" />
-
+<img width="1919" height="671" alt="image" src="https://github.com/user-attachments/assets/e7b8a996-c8b5-440d-985b-a7c58e3a3bce" />
+<img width="997" height="584" alt="image" src="https://github.com/user-attachments/assets/41cd3938-7e97-4256-adb4-b4313d15591a" />
+<img width="959" height="652" alt="image" src="https://github.com/user-attachments/assets/ce620167-65b6-43d0-84b5-22655a284874" />
+<img width="1228" height="750" alt="image" src="https://github.com/user-attachments/assets/745e58ac-0f89-4381-ba9c-d99901878ab8" />
 
 ---
 
