@@ -6,7 +6,7 @@ Aplicación web de recetario digital desarrollada como **Proyecto Final** de la 
 
 Link de app: [sazon-recetario-rho.vercel.app](https://sazon-recetario-rho.vercel.app/)
 
-Link de video: 
+Link de video: https://drive.google.com/file/d/1RwiLVXUo13pQjktwSR5yJ9X5AZU2Fx9_/view?t=4.465 
 
 ## Integrantes
 
