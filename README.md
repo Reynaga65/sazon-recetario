@@ -129,8 +129,7 @@ El desarrollo se registró mediante commits incrementales en este repositorio:
 
 ## Conclusiones del equipo
 
-El proyecto nos permitió aplicar la metodología de la Práctica 9 a un tema libre, organizarnos con GitHub, documentar el trabajo y usar IA de forma responsable para acelerar el desarrollo sin perder el control del código.
-
+El proyecto me permitió construir una aplicación web completa con HTML, CSS y JavaScript sin frameworks, organizar el código en archivos separados, usar GitHub para el control de versiones y su despliegue, y emplear la IA como apoyo sin perder el control del código. Aunque fue difícil hacerlo solo, me ayudó a organizarme mejor y a resolver los errores por mi cuenta, y al final logré tener una aplicación funcional.
 ---
 
 ## Licencia / Uso académico
