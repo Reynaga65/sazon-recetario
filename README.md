@@ -47,7 +47,7 @@ Las recetas de casa suelen estar dispersas en cuadernos, chats y capturas de pan
 
 ## Herramientas de IA utilizadas
 
-- **Grok (xAI)** y/o ChatGPT / otras herramientas autorizadas por el profesor.
+- Claude y Google Gemini
 - Uso principal: generar estructura inicial de pantallas, componentes reutilizables, estilos, validaciones del formulario, datos de ejemplo y documentación (README).
 - El equipo revisó, adaptó y comprendió todo el código generado.
 
