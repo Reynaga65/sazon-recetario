@@ -4,15 +4,15 @@ Aplicación web de recetario digital desarrollada como **Proyecto Final** de la 
 
 **Sazón** permite explorar recetas mexicanas, filtrarlas, ver ingredientes y pasos, agregar recetas propias y guardar favoritas. Todo se almacena localmente en el navegador.
 
-Link de app: [sazon-recetario-rho.vercel.app](https://sazon-recetario-rho.vercel.app/)
+Link de app: https://sazon-recetario-rho.vercel.app/
 
-Link de video: https://drive.google.com/file/d/1RwiLVXUo13pQjktwSR5yJ9X5AZU2Fx9_/view?t=4.465 
+Link de video: https://drive.google.com/file/d/1RwiLVXUo13pQjktwSR5yJ9X5AZU2Fx9_/view
 
 ## Integrantes
 
-| Nombre                    | Rol sugerido                         |
+| Nombre                    | Rol                                  |
 | ------------------------- | ------------------------------------ |
-| Juan Manuel Ramos Reynaga | Líder técnico / Unico en el equipo |
+| Juan Manuel Ramos Reynaga | Desarrollo individual                |
 
 ---
 
@@ -49,7 +49,7 @@ Las recetas de casa suelen estar dispersas en cuadernos, chats y capturas de pan
 
 - Claude y Google Gemini
 - Uso principal: generar estructura inicial de pantallas, componentes reutilizables, estilos, validaciones del formulario, datos de ejemplo y documentación (README).
-- El equipo revisó, adaptó y comprendió todo el código generado.
+- Revisé, adapté y comprendí todo el código generado.
 
 ---
 
@@ -127,7 +127,7 @@ El desarrollo se registró mediante commits incrementales en este repositorio:
 - `docs: actualiza README con capturas de pantalla y enlace de Vercel`
 ---
 
-## Conclusiones del equipo
+## Conclusione
 
 El proyecto me permitió construir una aplicación web completa con HTML, CSS y JavaScript sin frameworks, organizar el código en archivos separados, usar GitHub para el control de versiones y su despliegue, y emplear la IA como apoyo sin perder el control del código. Aunque fue difícil hacerlo solo, me ayudó a organizarme mejor y a resolver los errores por mi cuenta, y al final logré tener una aplicación funcional.
 ---
